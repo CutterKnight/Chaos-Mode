@@ -26,3 +26,4 @@ For questions, feedback, or collaboration, contact the developer here:
 https://discord.com/users/916243911389880361
 
 Dev By: CutterKnight
+Version : 1.0
